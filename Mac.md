@@ -2,7 +2,7 @@
 
 Accordion emulation written in C. Uses Mac keyboard and space bar to emulate a three row button accordion. There is a choice of midi instruments and keys, now including C System and B System. A Mac version has been released.
 
-![http://accordion.googlecode.com/files/Accordion-screenshot.png](http://accordion.googlecode.com/files/Accordion-screenshot.png)
+![http://accordion.googlecode.com/files/Accordion-screenshot.png](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/accordion/Accordion-mac.png)
 
   * Keys: F/Bb/Eb, G/C/F, A/D/G, C#/D/G, B/C/C#, C System, B System
   * Instruments: Standard midi set, defaults to accordion

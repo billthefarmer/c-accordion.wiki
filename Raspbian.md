@@ -2,7 +2,7 @@
 
 A Raspbian accordion emulator. Emulates a three row diatonic and continental chromatic accordion. There is a choice of midi intruments and keys, including C System and B System. This version uses the android EAS Sonivox midi synthesizer which may be found on [Github](https://github.com/billthefarmer/raspi-sonivox)
 
-![http://accordion.googlecode.com/svn/wiki/images/Accordion-raspi.png](http://accordion.googlecode.com/svn/wiki/images/Accordion-raspi.png)
+![http://accordion.googlecode.com/svn/wiki/images/Accordion-raspi.png](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/accordion/Accordion-raspi.png)
 
   * Keys: F/Bb/Eb, G/C/F, A/D/G, C#/D/G, B/C/C#, C System, B System
   * Instruments: Standard midi set, defaults to accordion
